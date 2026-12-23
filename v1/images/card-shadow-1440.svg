@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1440" height="850" viewBox="0 0 1440 850" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 1686557392">
+<g id="Rectangle 27999">
+<use xlink:href="#stroke0_0_35" fill="white"/>
+<mask id="stroke1_0_35" fill="white">
+<use xlink:href="#stroke0_0_35"/>
+</mask>
+<path d="M14 850H1426C1433.73 850 1440 843.732 1440 836V34C1440 26.268 1433.73 20 1426 20H14C6.26801 20 0 26.268 0 34V836C0 843.732 6.26803 850 14 850Z" stroke-width="2" stroke="#DF473A" stroke-opacity="0.3" mask="url(#stroke1_0_35)"/>
+</g>
+<g id="Polygon 1">
+<path d="M104 0L116.124 21H91.8756L104 0Z" fill="white"/>
+<mask id="stroke2_0_35" fill="white">
+<path d="M104 0L116.124 21H91.8756L104 0Z"/>
+</mask>
+<path d="M104 0L116.124 21H91.8756L104 0Z" stroke-width="2" stroke="#DF473A" stroke-opacity="0.3" mask="url(#stroke2_0_35)"/>
+</g>
+</g>
+<defs>
+<path id="stroke0_0_35" d="M0 34C0 26.268 6.26801 20 14 20H1426C1433.73 20 1440 26.268 1440 34V836C1440 843.732 1433.73 850 1426 850H14C6.26803 850 0 843.732 0 836V34Z"/>
+</defs>
+</svg>

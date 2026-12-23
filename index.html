@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tavish Infotech — All designs (Figma → HTML)</title>
+<style>
+:root{--ink:#0a0a0a;--red:#df473a;--grey:#64676d;--line:#ece7e1;--paper:#faf7f2}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+header{background:var(--ink);color:#fff;padding:56px 0 48px}
+header img{height:34px;margin-bottom:28px}
+h1{margin:0 0 12px;font:700 clamp(30px,4vw,46px)/1.1 Georgia,serif;letter-spacing:-.02em}
+h1 em{color:#ff7a6f}
+header p{margin:0;max-width:720px;color:#ffffffb0;font-size:16px;line-height:1.6}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.legend span{padding:6px 12px;border-radius:999px;border:1px solid #ffffff2e;font-size:13px;color:#ffffffcc}
+section{padding:48px 0 8px}
+h2{display:flex;align-items:center;gap:12px;margin:0 0 6px;font:700 24px/1.2 Georgia,serif}
+h2::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--red)}
+.sub{margin:0 0 22px;color:var(--grey);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 40px -24px #0a0a0a59;border-color:#df473a66}
+.thumb{aspect-ratio:16/10;background:#ddd;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.04)}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.name{font-weight:700;font-size:17px}
+.ver{flex:none;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600;background:var(--ink);color:#fff}
+.v1{background:#1f4e8c}.v2{background:#0a1124}.v3{background:#df473a}.v4{background:#5b2a86}.v5{background:linear-gradient(90deg,#df473a,#8f241b)}
+.desc{color:var(--grey);font-size:14px;line-height:1.5}
+.file{margin-top:4px;font:12px/1.4 ui-monospace,Menlo,monospace;color:#9a9ca1}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f3efe8;font-weight:600}
+td a{color:var(--red);font-weight:600}
+.tw{overflow-x:auto}
+footer{padding:40px 0 56px;color:var(--grey);font-size:14px;line-height:1.6}
+code{background:#f0ebe3;padding:1px 6px;border-radius:6px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="v3/images/logo-mark.svg" alt=""> <img src="v3/images/logo-text-w.svg" alt="Tavish Infotech" style="height:22px;margin-left:6px">
+  <h1>Tavish Infotech — <em>all designs</em> in one place</h1>
+  <p>Every page from the Figma file "Tavish-Dev", built as responsive HTML/CSS/JS. Pick a design below. On every page, click the Tavish logo to come back here. Designs of the same page are numbered (Home-1, Home-2…); the badge shows which Figma version each one comes from.</p>
+  <div class="legend"><span>V1 · Oracle service pages (1920)</span><span>V2 · Navy SEO home (1440)</span><span>V3 · Ink &amp; paper editorial (1440)</span><span>V4 · Tavish 2027 (1440)</span><span>V5 · New Service-3 redesign</span></div>
+</div></header>
+
+<main class="wrap">
+  <section>
+    <h2>Home page designs</h2>
+    <p class="sub">Three different home page designs from the Figma file.</p>
+    <div class="grid">
+      <a class="card" href="v2/home.html"><div class="thumb"><img src="hub/home1.webp" alt=""></div><div class="body"><div class="top"><span class="name">Home-1</span><span class="ver v2">V2</span></div><span class="desc">Navy SEO home with Services &amp; Industries dropdowns, bento services, AI section, case studies, FAQ.</span><span class="file">v2/home.html</span></div></a>
+      <a class="card" href="v3/index.html"><div class="thumb"><img src="hub/home2.webp" alt=""></div><div class="body"><div class="top"><span class="name">Home-2</span><span class="ver v3">V3</span></div><span class="desc">Editorial ink &amp; paper home with floating header and full mega menus, logo marquee, tech-stack tabs.</span><span class="file">v3/index.html</span></div></a>
+      <a class="card" href="v4/index.html"><div class="thumb"><img src="hub/home3.webp" alt=""></div><div class="body"><div class="top"><span class="name">Home-3</span><span class="ver v4">V4</span></div><span class="desc">"Tavish 2027" home with hero intro animation, services mega menu, Hire Tech Talent dropdown and quote form.</span><span class="file">v4/index.html</span></div></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Service pages</h2>
+    <p class="sub">Every service page in the design. The Oracle Database page has three designs; Service-3 is the newest.</p>
+    <div class="grid">
+      <a class="card" href="v1/oracle-database.html"><div class="thumb"><img src="hub/db1.webp" alt=""></div><div class="body"><div class="top"><span class="name">Oracle Database Service-1</span><span class="ver v1">V1</span></div><span class="desc">Full service page with Data Guard, training, engagement plans, process, testimonials and FAQ.</span><span class="file">v1/oracle-database.html</span></div></a>
+      <a class="card" href="v3/oracle-database-service.html"><div class="thumb"><img src="hub/db2.webp" alt=""></div><div class="body"><div class="top"><span class="name">Oracle Database Service-2</span><span class="ver v3">V3</span></div><span class="desc">"Oracle Database Services that never blink." Includes a what's-included grid.</span><span class="file">v3/oracle-database-service.html</span></div></a>
+      <a class="card" href="v5/oracle-database.html"><div class="thumb"><img src="hub/db3.webp" alt=""></div><div class="body"><div class="top"><span class="name">Oracle Database Service-3 · NEW</span><span class="ver v5">V5</span></div><span class="desc">New professional redesign: same content and colours, interactive Data Guard diagram, searchable service index, animations.</span><span class="file">v5/oracle-database.html</span></div></a>
+      <a class="card" href="v1/oracle-fusion.html"><div class="thumb"><img src="hub/fusion1.webp" alt=""></div><div class="body"><div class="top"><span class="name">Oracle Fusion Service-1</span><span class="ver v1">V1</span></div><span class="desc">Oracle Fusion Cloud ERP/HCM/SCM service page with module tabs.</span><span class="file">v1/oracle-fusion.html</span></div></a>
+      <a class="card" href="v1/oracle-apex.html"><div class="thumb"><img src="hub/apex1.webp" alt=""></div><div class="body"><div class="top"><span class="name">Oracle APEX Service-1</span><span class="ver v1">V1</span></div><span class="desc">Oracle APEX development service page with department switcher.</span><span class="file">v1/oracle-apex.html</span></div></a>
+      <a class="card" href="v1/oracle-cloud.html"><div class="thumb"><img src="hub/cloud1.webp" alt=""></div><div class="body"><div class="top"><span class="name">Oracle Cloud Service-1</span><span class="ver v1">V1</span></div><span class="desc">Oracle Cloud (OCI) migration journey service page.</span><span class="file">v1/oracle-cloud.html</span></div></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Other pages</h2>
+    <p class="sub">Contact and case study pages from V3.</p>
+    <div class="grid">
+      <a class="card" href="v3/contact.html"><div class="thumb"><img src="hub/contact.webp" alt=""></div><div class="body"><div class="top"><span class="name">Contact</span><span class="ver v3">V3</span></div><span class="desc">Contact page with a working form (validation, sending state and success message).</span><span class="file">v3/contact.html</span></div></a>
+      <a class="card" href="v3/case-study.html"><div class="thumb"><img src="hub/case.webp" alt=""></div><div class="body"><div class="top"><span class="name">Case Study</span><span class="ver v3">V3</span></div><span class="desc">Zero-downtime disaster recovery for a national bank.</span><span class="file">v3/case-study.html</span></div></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Header dropdowns, mega menus &amp; overlays</h2>
+    <p class="sub">These are built into the pages. On desktop, hover the menu item; on mobile, tap ☰.</p>
+    <div class="grid">
+      <a class="card" href="v3/index.html"><div class="thumb"><img src="hub/mega3.webp" alt=""></div><div class="body"><div class="top"><span class="name">Services mega menu</span><span class="ver v3">V3</span></div><span class="desc">Hover "Services" (Industries, Technologies, Portfolio, About and Insights open too).</span><span class="file">v3/index.html → Services</span></div></a>
+      <a class="card" href="v4/index.html"><div class="thumb"><img src="hub/mega4.webp" alt=""></div><div class="body"><div class="top"><span class="name">Services mega menu</span><span class="ver v4">V4</span></div><span class="desc">Hover "Services" in the header.</span><span class="file">v4/index.html → Services</span></div></a>
+      <a class="card" href="v4/index.html"><div class="thumb"><img src="hub/hire4.webp" alt=""></div><div class="body"><div class="top"><span class="name">Hire Tech Talent dropdown</span><span class="ver v4">V4</span></div><span class="desc">Engagement models dropdown. Hover "Hire Tech Talent".</span><span class="file">v4/index.html → Hire Tech Talent</span></div></a>
+      <a class="card" href="v4/index.html#quote"><div class="thumb"><img src="hub/quote4.webp" alt=""></div><div class="body"><div class="top"><span class="name">Consultation form</span><span class="ver v4">V4</span></div><span class="desc">"Book a free consultation" overlay. Opens from every Get a Quote button.</span><span class="file">v4/index.html#quote</span></div></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>By version</h2>
+    <p class="sub">Which file belongs to which Figma version.</p>
+    <div class="tw"><table>
+      <tr><th>Version</th><th>Folder</th><th>Pages</th><th>Fonts</th></tr>
+      <tr><td>V1</td><td><code>v1/</code></td><td><a href="v1/oracle-database.html">Oracle Database</a> · <a href="v1/oracle-fusion.html">Oracle Fusion</a> · <a href="v1/oracle-apex.html">Oracle APEX</a> · <a href="v1/oracle-cloud.html">Oracle Cloud</a> (with services mega menu)</td><td>Zodiak + Lufga</td></tr>
+      <tr><td>V2</td><td><code>v2/</code></td><td><a href="v2/home.html">Home-1</a> (Services / Industries dropdowns)</td><td>Manrope + Inter</td></tr>
+      <tr><td>V3</td><td><code>v3/</code></td><td><a href="v3/index.html">Home-2</a> · <a href="v3/oracle-database-service.html">Oracle Database Service-2</a> · <a href="v3/contact.html">Contact</a> · <a href="v3/case-study.html">Case Study</a> (mega menus)</td><td>Zodiak + Fraunces + Plus Jakarta Sans</td></tr>
+      <tr><td>V4</td><td><code>v4/</code></td><td><a href="v4/index.html">Home-3</a> (intro animation, Services mega menu, Hire Tech Talent dropdown, <a href="v4/index.html#quote">consultation form</a>, mobile menu)</td><td>Zodiak + Lufga</td></tr>
+      <tr><td>V5</td><td><code>v5/</code></td><td><a href="v5/oracle-database.html">Oracle Database Service-3</a> (new redesign: mega menu, dropdowns, sticky section nav, animations)</td><td>Zodiak + Lufga</td></tr>
+    </table></div>
+  </section>
+</main>
+<footer><div class="wrap">
+  Every page is responsive: it is checked at 390, 768, 1024, 1366 and 1920 px, with no horizontal scroll. The layout scales with the screen and is capped at a maximum width, so it never stretches across very wide screens.<br>
+  <b>Fonts:</b> Zodiak loads from Fontshare when you are online. Lufga is a paid font, so add <code>Lufga-Regular/Medium/SemiBold.woff2</code> to <code>v1/fonts</code> and <code>v4/fonts</code>. Until then, Urbanist is used in its place.
+</div></footer>
+</body>
+</html>

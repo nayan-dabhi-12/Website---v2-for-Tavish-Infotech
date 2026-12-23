@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.zip
+node_modules/
+.env
+.vscode/
+.idea/
+**/Lufga*.woff2
+**/Lufga*.woff
+**/Lufga*.otf
+**/Lufga*.ttf

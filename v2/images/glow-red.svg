@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1152" height="1152" viewBox="0 0 1152 1152" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle id="bg &#194;&#183; red glow" cx="576" cy="576" r="576" fill="url(#paint0_radial_0_87)"/>
+<defs>
+<radialGradient id="paint0_radial_0_87" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(576 576) scale(576)">
+<stop stop-color="#DF473A" stop-opacity="0.28"/>
+<stop offset="1" stop-color="#DF473A" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

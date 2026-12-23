@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oracle Database Consulting &amp; Managed Support — Tavish Infotech</title>
+  <meta name="description" content="Oracle Partner delivering licensing advisory, architecture, migration, and managed support.">
+  <link rel="icon" href="images/logo-mark.svg">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=zodiak@400,700,800,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container nav-bar">
+      <a href="../index.html" class="brand" aria-label="Tavish Infotech — all designs">
+        <img src="images/logo-mark.svg" alt="" class="brand-mark" width="70" height="70" style="--w:4.375rem;--h:4.375rem">
+        <img src="images/logo-text.svg" alt="Tavish Infotech Pvt. Ltd." class="brand-text" width="176" height="47">
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="#">AI <img src="images/icon-chevron-down.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"></a></li>
+          <li class="has-mega">
+            <button class="nav-mega-btn active" aria-expanded="false">Services <img src="images/icon-chevron-down-red.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem" class="chev"></button>
+            <div class="mega" role="region" aria-label="Services menu">
+              <div class="mega-cols">
+                <div class="mm-col mm-col--tech"><h3>Technology</h3><ul><li><button class="mm-tech is-active">Oracle<img src="images/icon-arrow-right-white34.svg" alt="" width="26" height="26" style="--w:1.625rem;--h:1.625rem"></button></li><li><button class="mm-tech">SAP<img src="images/icon-arrow-right-white34.svg" alt="" width="26" height="26" style="--w:1.625rem;--h:1.625rem"></button></li><li><button class="mm-tech">Odoo<img src="images/icon-arrow-right-white34.svg" alt="" width="26" height="26" style="--w:1.625rem;--h:1.625rem"></button></li><li><button class="mm-tech">ErpNext<img src="images/icon-arrow-right-white34.svg" alt="" width="26" height="26" style="--w:1.625rem;--h:1.625rem"></button></li><li><button class="mm-tech">AI &amp; Data<img src="images/icon-arrow-right-white34.svg" alt="" width="26" height="26" style="--w:1.625rem;--h:1.625rem"></button></li><li><button class="mm-tech">Data Warehouse<img src="images/icon-arrow-right-white34.svg" alt="" width="26" height="26" style="--w:1.625rem;--h:1.625rem"></button></li><li><button class="mm-tech">Analytics<img src="images/icon-arrow-right-white34.svg" alt="" width="26" height="26" style="--w:1.625rem;--h:1.625rem"></button></li><li><button class="mm-tech">Cloud &amp; DevOps<img src="images/icon-arrow-right-white34.svg" alt="" width="26" height="26" style="--w:1.625rem;--h:1.625rem"></button></li><li><button class="mm-tech">Cyber Sercurity<img src="images/icon-arrow-right-white34.svg" alt="" width="26" height="26" style="--w:1.625rem;--h:1.625rem"></button></li></ul></div>
+                <div class="mm-col mm-col--svc"><h3>Services</h3><ul><li><a href="oracle-database.html" class="mm-svc is-current"><span class="mm-svc-t">Oracle Database<img src="images/icon-arrow-right-red.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></span><small>Secure &amp; Scalable Database Solutions</small></a></li><li><a href="oracle-fusion.html" class="mm-svc"><span class="mm-svc-t">Oracle Fusion<img src="images/icon-arrow-right-red.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></span><small>Unified Cloud Solutions For Modern Businesses</small></a></li><li><a href="oracle-apex.html" class="mm-svc"><span class="mm-svc-t">Oracle APEX<img src="images/icon-arrow-right-red.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></span><small>Rapid Application Development With Oracle APEX</small></a></li><li><a href="oracle-cloud.html" class="mm-svc"><span class="mm-svc-t">Oracle Cloud<img src="images/icon-arrow-right-red.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></span><small>Secure Cloud Solutions For Modern Businesses</small></a></li><li><a href="#" class="mm-svc"><span class="mm-svc-t">Oracle Cloud Integraion<img src="images/icon-arrow-right-red.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></span><small>Connect Systems With Seamless Cloud Integration</small></a></li><li><a href="#" class="mm-svc"><span class="mm-svc-t">Oracle Forms and Reports<img src="images/icon-arrow-right-red.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></span><small>Modernize Legacy Oracle Forms Applications</small></a></li><li><a href="#" class="mm-svc"><span class="mm-svc-t">BI Publisher<img src="images/icon-arrow-right-red.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></span><small>Dynamic Reports For Better Business Insights</small></a></li></ul></div>
+                <div class="mm-col mm-col--line"><h3>Service line</h3><div class="mm-line"><h4>Implementation</h4><ul><li>Installation &amp; Configuration</li><li>Upgrades &amp; Version Migration</li></ul></div><div class="mm-line"><h4>Availability &amp; DR</h4><ul><li>Data Guard &amp; Disaster Recovery</li><li>DR Testing &amp; Resilience Drills</li></ul></div><div class="mm-line"><h4>Migration</h4><ul><li>GoldenGate &amp; Real-Time Replication</li><li>Cross-Database Migration</li><li>Cloud &amp; Platform Migration</li><li>Data Integration &amp; ETL</li></ul></div></div>
+              </div>
+              <div class="mega-cta">
+                <div><p class="mega-cta-title">Need Oracle Expertise?</p><p>Get expert Oracle guidance tailored to your business needs, delivering secure, scalable, and smarter solutions.</p></div>
+                <a href="#contact" class="btn btn-primary btn-sm">Talk to an Expert <img src="images/icon-arrow-up-right-white.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></a>
+              </div>
+            </div>
+          </li>
+          <li><a href="#">Industries <img src="images/icon-chevron-down.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"></a></li>
+          <li><a href="#">Case Studies</a></li>
+          <li><a href="#">Company <img src="images/icon-chevron-down.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"></a></li>
+          <li><a href="#blog">Resources <img src="images/icon-chevron-down.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"></a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary btn-sm">Get a Free Quote <img src="images/icon-chat.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <img src="images/hero-bg.svg" alt="" class="hero-bg" aria-hidden="true">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="hero-kicker">Oracle Database Consulting &amp; Managed Support</p>
+        <h1 class="hero-title">Oracle Databases that Stay Up, <span class="accent">Stay Compliant, and Stay Yours.</span></h1>
+        <p class="hero-text">Tavish Infotech is an Oracle Partner delivering licensing advisory, architecture, migration, and managed support for enterprises running mission-critical Oracle estates — on-premises, in the cloud, or across both.</p>
+        <div class="btn-row">
+          <a href="#contact" class="btn btn-primary btn-shadow">Request an Assessment <img src="images/icon-arrow-up-right-white.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></a>
+          <a href="#services" class="btn btn-outline">View All Services <img src="images/icon-arrow-up-right-dark.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="images/hero-image.webp" alt="Oracle database dashboard with security and analytics illustration" width="669" height="688">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLIENT LOGOS ============ -->
+  <section class="logo-strip" aria-label="Clients">
+    <div class="logo-track">
+      <div class="logo-set">
+        <img src="images/client-tinder.svg" alt="Tinder" style="height:2.75rem">
+        <img src="images/client-walmart.svg" alt="Walmart" style="height:2.75rem">
+        <img src="images/client-linkedin.svg" alt="LinkedIn" style="height:2.4375rem">
+        <img src="images/client-amazon.svg" alt="Amazon" style="height:2.75rem">
+        <img src="images/client-google.svg" alt="Google" style="height:3.125rem">
+        <img src="images/client-slack.svg" alt="Slack" style="height:2.625rem">
+        <img src="images/client-airbnb.svg" alt="Airbnb" style="height:3.125rem">
+        <img src="images/client-spotify.svg" alt="Spotify" style="height:2.875rem">
+        <img src="images/client-intel.svg" alt="Intel" style="height:1.875rem">
+        <img src="images/client-natgeo.svg" alt="National Geographic" style="height:2.25rem">
+      </div>
+      <div class="logo-set" aria-hidden="true">
+        <img src="images/client-tinder.svg" alt="" style="height:2.75rem">
+        <img src="images/client-walmart.svg" alt="" style="height:2.75rem">
+        <img src="images/client-linkedin.svg" alt="" style="height:2.4375rem">
+        <img src="images/client-amazon.svg" alt="" style="height:2.75rem">
+        <img src="images/client-google.svg" alt="" style="height:3.125rem">
+        <img src="images/client-slack.svg" alt="" style="height:2.625rem">
+        <img src="images/client-airbnb.svg" alt="" style="height:3.125rem">
+        <img src="images/client-spotify.svg" alt="" style="height:2.875rem">
+        <img src="images/client-intel.svg" alt="" style="height:1.875rem">
+        <img src="images/client-natgeo.svg" alt="" style="height:2.25rem">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="section-sm">
+    <div class="container stats">
+      <div class="stat-card">
+        <p class="stat-num">28</p>
+        <h3 class="stat-title">Service lines</h3>
+        <p class="stat-text">Licensing through security auditing, under one contract</p>
+      </div>
+      <div class="stat-card stat-card--red">
+        <div class="stat-body">
+          <p class="stat-num stat-num--lg">24×7</p>
+          <h3 class="stat-title">Gold-tier Response</h3>
+          <p class="stat-text">Critical incidents acknowledged around the clock</p>
+        </div>
+        <button class="stat-video" aria-label="Play video">
+          <img src="images/stats-team.webp" alt="Tavish team at work" class="stat-video-img">
+          <span class="play-btn"><img src="images/icon-play.svg" alt="" width="28" height="28" style="--w:1.75rem;--h:1.75rem"></span>
+        </button>
+      </div>
+      <div class="stat-card stat-card--white">
+        <p class="stat-num">03</p>
+        <h3 class="stat-title">Engagement Models</h3>
+        <p class="stat-text">Hourly, retainer, or a dedicated DBA on your team</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DATA GUARD (dark) ============ -->
+  <section class="section section-dark dg">
+    <img src="images/dg-smoke-bg.webp" alt="" class="section-bg-img dg-bg" aria-hidden="true">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Training &amp; Enablement</p>
+          <h2 class="h2">Built for Zero Data Loss, <span class="accent">Not Just Uptime</span></h2>
+        </div>
+        <span class="v-divider" aria-hidden="true"></span>
+        <p class="lead">A Data Guard topology is the backbone of most of the DR engagements we run: a primary shipping redo to one or more standbys, with an observer watching both sides so a failure doesn't wait for a human to notice it.</p>
+      </div>
+      <div class="dg-grid">
+        <div class="dg-list">
+          <article class="dg-item is-active">
+            <span class="icon-box icon-box--dark"><img src="images/icon-database-white.svg" alt="" width="56" height="56" style="--w:3.5rem;--h:3.5rem"></span>
+            <div>
+              <h3>Redo Transport</h3>
+              <p>Shipped SYNC to the local standby for zero data loss (RPO 0), and ASYNC to the remote standby to avoid primary-side latency across the WAN.</p>
+            </div>
+          </article>
+          <article class="dg-item">
+            <span class="icon-box icon-box--dark"><img src="images/icon-database-white.svg" alt="" width="56" height="56" style="--w:3.5rem;--h:3.5rem"></span>
+            <div>
+              <h3>Apply</h3>
+              <p>Standby databases apply redo in real time via Managed Recovery, kept a fixed number of seconds behind so logical corruption can be caught before it propagates.</p>
+            </div>
+          </article>
+          <article class="dg-item">
+            <span class="icon-box icon-box--dark"><img src="images/icon-database-white.svg" alt="" width="56" height="56" style="--w:3.5rem;--h:3.5rem"></span>
+            <div>
+              <h3>Fast-Start Failover</h3>
+              <p>The observer triggers automatic failover to the local standby if the primary is unreachable past the configured threshold — typically 15–30 seconds, tuned to your network.</p>
+            </div>
+          </article>
+          <article class="dg-item">
+            <span class="icon-box icon-box--dark"><img src="images/icon-database-white.svg" alt="" width="56" height="56" style="--w:3.5rem;--h:3.5rem"></span>
+            <div>
+              <h3>Switchover vs. failover</h3>
+              <p>Planned maintenance uses a switchover with no data loss and a role reversal in under a minute; failover is reserved for unplanned primary outages.</p>
+            </div>
+          </article>
+        </div>
+        <div class="dg-media">
+          <img src="images/dg-diagram.webp" alt="Oracle Data Guard topology: primary, standby, observer, SYNC/ASYNC redo transport and automatic failover" width="916" height="610">
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ============ SERVICES ============ -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Oracle Services</p>
+          <h2 class="h2">Twenty-Eight Service Lines, <span class="accent">One Oracle Estate</span></h2>
+        </div>
+        <span class="v-divider" aria-hidden="true"></span>
+        <p class="lead">Organized as a working index across twelve categories — from the licensing conversation before you buy hardware, to the 2am page when a node goes down.</p>
+      </div>
+      <div class="chips" role="tablist">
+        <button class="chip is-active" data-target="svc-architecture">4 Architecture</button>
+        <button class="chip" data-target="svc-implementation">2 Implementation</button>
+        <button class="chip" data-target="svc-implementation">2 Availability &amp; DR</button>
+        <button class="chip" data-target="svc-performance">2 Performance</button>
+        <button class="chip" data-target="svc-migration">2 Migration</button>
+        <button class="chip" data-target="svc-backup">2 Backup &amp; Recovery</button>
+        <button class="chip" data-target="svc-security">2 Security</button>
+        <button class="chip" data-target="svc-operations">2 Operations</button>
+        <button class="chip" data-target="svc-development">2 Development Support</button>
+        <button class="chip" data-target="svc-advisory">2 Advisory</button>
+        <button class="chip" data-target="svc-governance">2 Governance</button>
+        <button class="chip" data-target="svc-specialty">2 Specialty</button>
+      </div>
+      <div class="svc-scroll">
+      <div class="svc-group" id="svc-architecture">
+        <div class="svc-group-head"><h3>Architecture</h3><span>(4 Services)</span><i></i></div>
+        <div class="svc-grid">
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Enterprise Architecture &amp; Capacity Planning</h4>
+            <p>Target-state design for a new or growing Oracle estate — server, storage, and network sizing backed by a bill of materials and a growth forecast, not a rule of thumb.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Architecture diagram &amp; BOM, capacity &amp; growth forecast, risk analysis</p>
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Data Modelling &amp; Schema Design</h4>
+            <p>Target-state design for a new or growing Oracle estate — server, storage, and network sizing backed by a bill of materials and a growth forecast, not a rule of thumb.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Architecture diagram &amp; BOM, capacity &amp; growth forecast, risk analysis</p>
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>RAC &amp; Multi-Node Clustering</h4>
+            <p>Oracle RAC design and build-out across two or more nodes, sized for the workload rather than copied from a reference architecture.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Cluster topology design, interconnect &amp; voting disk configuration, node failover test results</p>
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>On-Premises, Cloud &amp; Hybrid Architecture</h4>
+            <p>Oracle running on your own hardware, on OCI, AWS, or Azure, or split across both, designed as one architecture rather than two.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Target-state architecture diagram, network &amp; connectivity plan, cloud sizing recommendation</p>
+          </div>
+        </article>
+        </div>
+      </div>
+      <div class="svc-group" id="svc-implementation">
+        <div class="svc-group-head"><h3>Implementation</h3><span>(2 Services)</span><i></i></div>
+        <div class="svc-grid">
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Data Guard &amp; Disaster Recovery</h4>
+            <p>Physical and logical standby databases with Fast-Start Failover, sized to your actual RPO/RTO targets rather than a generic template.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Standby database build, broker &amp; FSFO configuration, DR runbook with tested failover</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>DR Testing &amp; Resilience Drills</h4>
+            <p>Scheduled failover and failback drills against your actual Data Guard or RAC configuration, with evidence you can hand to an auditor.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> DR test plan, failover/failback evidence report, resiliency gap list</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        </div>
+      </div>
+      <div class="svc-group" id="svc-performance">
+        <div class="svc-group-head"><h3>Performance</h3><span>(2 Services)</span><i></i></div>
+        <div class="svc-grid">
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Performance Tuning &amp; Health Checks</h4>
+            <p>AWR- and ASH-based diagnosis of contention, wait events, and SQL execution plans, with fixes ranked by impact.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Standby database build, broker &amp; FSFO configuration, DR runbook with tested failover</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Storage &amp; I/O Optimization</h4>
+            <p>ASM diskgroup layout, redo and undo placement, and storage-tier decisions driven by actual I/O wait data rather than vendor defaults.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> I/O layout review, ASM diskgroup redesign, storage tiering recommendation</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        </div>
+      </div>
+      <div class="svc-group" id="svc-migration">
+        <div class="svc-group-head"><h3>Migration</h3><span>(4 Services)</span><i></i></div>
+        <div class="svc-grid">
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>GoldenGate &amp; Real-Time Replication</h4>
+            <p>Low-downtime replication for migrations, reporting offload, and multi-region synchronization using Oracle GoldenGate.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Extract/replicat configuration, conflict detection &amp; resolution rules, replication lag monitoring</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Cross-Database Migration</h4>
+            <p>Schema and data migration to or from Oracle — PostgreSQL, MySQL, or SQL Server — with a tested cutover window instead of an open-ended one.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Schema conversion report, data validation &amp; reconciliation, cutover &amp; rollback plan</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Cloud &amp; Platform Migration</h4>
+            <p>Lift-and-shift, re-platform, or modernize moves to OCI, AWS, or Azure, using Data Pump, GoldenGate, or RMAN depending on downtime tolerance.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Migration approach &amp; tooling plan, cutover runbook, post-migration validation report</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Data Integration &amp; ETL</h4>
+            <p>Change data capture and extract patterns feeding your data warehouse or analytics platform from Oracle, without hammering production.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> CDC/extract design, integration pattern (API, Kafka, ETL), load validation</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        </div>
+      </div>
+      <div class="svc-group" id="svc-backup">
+        <div class="svc-group-head"><h3>Backup &amp; Recovery</h3><span>(2 Services)</span><i></i></div>
+        <div class="svc-grid">
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Backup Strategy &amp; Implementation</h4>
+            <p>RMAN backup design — full, incremental, block change tracking — with a retention policy you understand and can actually restore from.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Backup schedule &amp; retention policy, backup automation scripts, restore validation report</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Recovery Planning &amp; Testing</h4>
+            <p>Point-in-time recovery and archivelog strategy, tested on a real restore rather than assumed to work.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Recovery runbook, archivelog retention plan, tested restore evidence</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        </div>
+      </div>
+      <div class="svc-group" id="svc-security">
+        <div class="svc-group-head"><h3>Security</h3><span>(2 Services)</span><i></i></div>
+        <div class="svc-grid">
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Security, Compliance &amp; Auditing</h4>
+            <p>Transparent Data Encryption, data masking, and audit configuration aligned to PCI DSS, GDPR, or HIPAA requirements.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> TDE &amp; masking implementation, audit policy configuration, compliance gap report</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Vulnerability Assessment &amp; Remediation</h4>
+            <p>A pass through privileged accounts, risky configurations, and default settings most audits flag first — fixed, not just listed.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Vulnerability scan report, remediation plan, re-scan verification</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        </div>
+      </div>
+      <div class="svc-group" id="svc-operations">
+        <div class="svc-group-head"><h3>Operations</h3><span>(2 Services)</span><i></i></div>
+        <div class="svc-grid">
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Monitoring &amp; Automation</h4>
+            <p>Oracle Enterprise Manager and Grafana dashboards backed by Ansible and Terraform, so patching and provisioning stop being manual.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> OEM/Grafana dashboard setup, Ansible playbooks for patching, Terraform provisioning templates</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Patch Management &amp; Lifecycle</h4>
+            <p>Quarterly and emergency patching planned around a tested staging pass, plus a clear view of databases approaching end of Oracle support.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Patch calendar, staging test results, EOL / upgrade roadmap</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        </div>
+      </div>
+      <div class="svc-group" id="svc-development">
+        <div class="svc-group-head"><h3>Development Support</h3><span>(2 Services)</span><i></i></div>
+        <div class="svc-grid">
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>SQL &amp; PL/SQL Review</h4>
+            <p>Code and index review aimed at the queries actually causing lock contention or full scans, with fixes your developers can ship.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> SQL review report, indexing recommendations, PL/SQL remediation examples</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Environment Provisioning &amp; Cloning</h4>
+            <p>Fast, repeatable dev, test, and UAT refreshes from production using RMAN duplication, Data Pump, or storage snapshots, with sensitive data masked.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Cloning/refresh procedure, data masking ruleset, environment refresh schedule</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        </div>
+      </div>
+      <div class="svc-group" id="svc-advisory">
+        <div class="svc-group-head"><h3>Advisory</h3><span>(2 Services)</span><i></i></div>
+        <div class="svc-grid">
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Oracle Licensing &amp; Hardware Advisory</h4>
+            <p>Independent guidance on Processor and Named User Plus metrics, virtualization and soft-partitioning compliance, and renewal or true-up planning before your next audit.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> License position report, hardware sizing recommendation, renewal negotiation brief</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Cloud Cost &amp; TCO Analysis</h4>
+            <p>A straight comparison of on-premises versus OCI, AWS, or Azure total cost of ownership, including the licensing implications virtualization introduces.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> TCO comparison model, licensing risk notes, per-platform sizing recommendation</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        </div>
+      </div>
+      <div class="svc-group" id="svc-governance">
+        <div class="svc-group-head"><h3>Governance</h3><span>(2 Services)</span><i></i></div>
+        <div class="svc-grid">
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Database Governance &amp; Standards</h4>
+            <p>Naming conventions, change management process, and a DBA playbook, so the next migration or incident doesn’t depend on one person’s memory.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Standards playbook, change management process, runbook template set</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Health Assessment &amp; Remediation</h4>
+            <p>A structured audit across performance, security, and DR readiness, with findings ranked by risk rather than dumped in a spreadsheet.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Health assessment report, prioritized remediation roadmap, executive summary</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        </div>
+      </div>
+      <div class="svc-group" id="svc-specialty">
+        <div class="svc-group-head"><h3>Specialty</h3><span>(2 Services)</span><i></i></div>
+        <div class="svc-grid">
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Real Application Testing &amp; Load Testing</h4>
+            <p>Validate a patch, upgrade, or architecture change against a captured production workload before it reaches production, using Oracle Real Application Testing.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Workload capture, replay test results, go/no-go recommendation</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        <article class="svc-card">
+          <span class="icon-box"><img src="images/icon-database-red.svg" alt="" width="58" height="58" style="--w:3.625rem;--h:3.625rem"></span>
+          <div class="svc-body">
+            <h4>Multitenant (CDB/PDB) Consolidation</h4>
+            <p>Consolidate standalone databases into a multitenant architecture to cut licensing and operational overhead, without merging workloads that shouldn’t share resources.</p>
+            <p class="svc-deliv"><img src="images/icon-arrow-right-grey.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> Consolidation plan, PDB migration, resource isolation validation</p>
+          <img src="images/icon-round-arrow.svg" alt="" class="svc-arrow" width="46" height="46" style="--w:2.875rem;--h:2.875rem">
+          </div>
+        </article>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+  <!-- ============ CTA BANNER ============ -->
+  <section class="cta-banner">
+    <img src="images/cta-wave.webp" alt="" class="cta-wave" aria-hidden="true">
+    <img src="images/cta-oracle-building.webp" alt="" class="cta-building" aria-hidden="true">
+    <div class="container cta-inner">
+      <p class="eyebrow">Let’s Build Together</p>
+      <h2 class="h2 h2--xl">Need Oracle <span class="accent">Expertise?</span></h2>
+      <p class="cta-text">Get expert Oracle guidance tailored to your business needs, delivering secure, scalable, and smarter solutions.</p>
+      <a href="#contact" class="btn btn-primary btn-shadow">Talk to an Expert <img src="images/icon-arrow-up-right-white.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></a>
+    </div>
+  </section>
+
+  <!-- ============ MIGRATION PATHS ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="mig-head">
+        <div class="mig-copy">
+          <p class="eyebrow">Data Migration</p>
+          <h2 class="h2">Migration Paths to and <span class="accent">From Oracle</span></h2>
+          <p class="lead lead--dark">Every migration starts with a schema conversion decision and ends with a cutover window someone has to defend. Here's our default approach for each source engine.</p>
+        </div>
+        <div class="mig-media">
+          <img src="images/migration-hero.webp" alt="PostgreSQL, MySQL and SQL Server databases connected to Oracle" width="704" height="338">
+        </div>
+      </div>
+      <div class="mig-grid">
+        <article class="mig-card">
+          <div class="mig-flow">
+            <span class="logo-tile"><img src="images/logo-postgres.webp" alt="PostgreSQL"></span>
+            <span class="mig-arrows"><img src="images/icon-arrow-long-right.svg" alt="" width="48" height="24" style="--w:3rem;--h:1.5rem"><img src="images/icon-arrow-long-left.svg" alt="" width="48" height="24" style="--w:3rem;--h:1.5rem" class="flip-x"></span>
+            <span class="logo-tile"><img src="images/logo-oracle.webp" alt="Oracle" class="logo-oracle"></span>
+          </div>
+          <h3>PL/pgSQL to PL/SQL</h3>
+          <p>Schema and stored procedures converted with ora2pg, data moved through Oracle GoldenGate for near-zero downtime, and a parallel-run reconciliation window before the application cuts over.</p>
+        </article>
+        <article class="mig-card">
+          <div class="mig-flow">
+            <span class="logo-tile"><img src="images/logo-mysql.webp" alt="MySQL"></span>
+            <span class="mig-arrows"><img src="images/icon-arrow-long-right.svg" alt="" width="48" height="24" style="--w:3rem;--h:1.5rem"><img src="images/icon-arrow-long-left.svg" alt="" width="48" height="24" style="--w:3rem;--h:1.5rem" class="flip-x"></span>
+            <span class="logo-tile"><img src="images/logo-oracle.webp" alt="Oracle" class="logo-oracle"></span>
+          </div>
+          <h3>InnoDB to Oracle tablespaces</h3>
+          <p>Schema mapped through Oracle SQL Developer's migration workbench, data moved in batches, and auto-increment, collation, and datatype mismatches resolved before the first reconciliation pass.</p>
+        </article>
+        <article class="mig-card">
+          <div class="mig-flow">
+            <span class="logo-tile"><img src="images/logo-sqlserver.webp" alt="Microsoft SQL Server"></span>
+            <span class="mig-arrows"><img src="images/icon-arrow-long-right.svg" alt="" width="48" height="24" style="--w:3rem;--h:1.5rem"><img src="images/icon-arrow-long-left.svg" alt="" width="48" height="24" style="--w:3rem;--h:1.5rem" class="flip-x"></span>
+            <span class="logo-tile"><img src="images/logo-oracle.webp" alt="Oracle" class="logo-oracle"></span>
+          </div>
+          <h3>T-SQL to PL/SQL</h3>
+          <p>Stored procedures rewritten to PL/SQL, SSIS pipelines replaced with GoldenGate or Data Pump depending on downtime tolerance, and identity-column behavior rebuilt with sequences and triggers.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- ============ TRAINING ============ -->
+  <section class="section section-tint">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Training &amp; Enablement</p>
+          <h2 class="h2">Master Oracle Database <span class="accent">Administration</span></h2>
+        </div>
+        <span class="v-divider" aria-hidden="true"></span>
+        <p class="lead">Delivered on-site or remote, to your DBA team or developers who need to stop guessing at execution plans. Cohorts capped at 12 so everyone gets hands-on time.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table train-table">
+          <thead><tr>
+            <th><span class="th-ico"><img src="images/icon-database-red40.svg" alt="" width="40" height="40" style="--w:2.5rem;--h:2.5rem"> Model</span></th>
+            <th><span class="th-ico"><img src="images/icon-clock-red.svg" alt="" width="40" height="40" style="--w:2.5rem;--h:2.5rem"> Format</span></th>
+            <th><span class="th-ico"><img src="images/icon-users-red.svg" alt="" width="40" height="40" style="--w:2.5rem;--h:2.5rem"> Audience</span></th>
+          </tr></thead>
+          <tbody>
+          <tr>
+            <td><div class="course"><span class="icon-box icon-box--sm"><img src="images/icon-settings-red.svg" alt="" width="42" height="42" style="--w:2.625rem;--h:2.625rem"></span><div><strong>Installation &amp; Patching Fundamentals</strong><small>Grid Infrastructure, ASM, OPatch, RU application</small></div></div></td>
+            <td data-label="Format">2 days, hands-on</td>
+            <td data-label="Audience">Junior DBAs, ops engineers</td>
+          </tr>
+          <tr>
+            <td><div class="course"><span class="icon-box icon-box--sm"><img src="images/icon-database-red40.svg" alt="" width="42" height="42" style="--w:2.625rem;--h:2.625rem"></span><div><strong>Backup &amp; Recovery with RMAN</strong><small>Backup strategy, point-in-time recovery, block recovery</small></div></div></td>
+            <td data-label="Format">1 day, hands-on</td>
+            <td data-label="Audience">Junior DBAs, ops engineers</td>
+          </tr>
+          <tr>
+            <td><div class="course"><span class="icon-box icon-box--sm"><img src="images/icon-shield-red.svg" alt="" width="42" height="42" style="--w:2.625rem;--h:2.625rem"></span><div><strong>Data Guard &amp; RAC Workshop</strong><small>Broker setup, switchover drills, node failure simulation</small></div></div></td>
+            <td data-label="Format">3 days, lab-based</td>
+            <td data-label="Audience">Junior DBAs, ops engineers</td>
+          </tr>
+          <tr>
+            <td><div class="course"><span class="icon-box icon-box--sm"><img src="images/icon-chart-red.svg" alt="" width="42" height="42" style="--w:2.625rem;--h:2.625rem"></span><div><strong>Performance Tuning with AWR/ASH</strong><small>Reading AWR reports, wait event analysis, SQL tuning advisor</small></div></div></td>
+            <td data-label="Format">2 days, hands-on</td>
+            <td data-label="Audience">Junior DBAs, ops engineers</td>
+          </tr>
+          <tr>
+            <td><div class="course"><span class="icon-box icon-box--sm"><img src="images/icon-code-red.svg" alt="" width="42" height="42" style="--w:2.625rem;--h:2.625rem"></span><div><strong>PL/SQL for Developers</strong><small>Packages, bulk operations, exception handling, tuning cursors</small></div></div></td>
+            <td data-label="Format">3 days, hands-on</td>
+            <td data-label="Audience">Junior DBAs, ops engineers</td>
+          </tr>
+          <tr>
+            <td><div class="course"><span class="icon-box icon-box--sm"><img src="images/icon-file-red.svg" alt="" width="42" height="42" style="--w:2.625rem;--h:2.625rem"></span><div><strong>Security &amp; Auditing Practices</strong><small>TDE, VPD, unified auditing, privilege analysis</small></div></div></td>
+            <td data-label="Format">1 day, workshop</td>
+            <td data-label="Audience">Junior DBAs, ops engineers</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ENGAGEMENT MODELS ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Flexible Engagement</p>
+          <h2 class="h2">Flexible Expertise, <span class="accent d-block">Built Around Your Needs</span></h2>
+        </div>
+        <span class="v-divider" aria-hidden="true"></span>
+        <p class="lead">Delivered on-site or remote, to your DBA team or developers who need to stop guessing at execution plans. Cohorts capped at 12 so everyone gets hands-on time.</p>
+      </div>
+      <div class="eng-grid">
+        <article class="eng-card">
+          <span class="eng-num" aria-hidden="true">01</span>
+          <span class="eng-icon"><img src="images/engage-hourly.webp" alt=""></span>
+          <hr class="eng-rule eng-rule--short">
+          <h3>Hourly DBA Support</h3>
+          <p>Pay for verified hours against a specific ticket or task. No monthly minimum, no long-term commitment — request support when you need it.</p>
+          <hr class="eng-rule">
+          <h4>Best for</h4>
+          <p class="eng-best">Teams with an in-house DBA who need overflow capacity or a second opinion on a tricky problem.</p>
+        </article>
+        <article class="eng-card">
+          <span class="eng-num" aria-hidden="true">02</span>
+          <span class="eng-icon"><img src="images/engage-retainer.webp" alt=""></span>
+          <hr class="eng-rule eng-rule--short">
+          <h3>Monthly Retainer</h3>
+          <p>A fixed block of hours each month, covering routine maintenance, patching windows, and a set number of incidents at an agreed response time.</p>
+          <hr class="eng-rule">
+          <h4>Best for</h4>
+          <p class="eng-best">Teams that need predictable Oracle coverage without the overhead of hiring a full-time DBA.</p>
+        </article>
+        <article class="eng-card">
+          <span class="eng-num" aria-hidden="true">03</span>
+          <span class="eng-icon"><img src="images/engage-dedicated.webp" alt=""></span>
+          <hr class="eng-rule eng-rule--short">
+          <h3>Dedicated DBA Resource</h3>
+          <p>One of our DBAs works as an extension of your team, on your schedule and your tooling, for the length of the engagement.</p>
+          <hr class="eng-rule">
+          <h4>Best for</h4>
+          <p class="eng-best">Large estates, active migration programs, or backfilling a departing DBA without a hiring gap.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SUPPORT PLANS (dark) ============ -->
+  <section class="section section-dark plans">
+    <img src="images/plans-wave.svg" alt="" class="plans-wave" aria-hidden="true">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Support Plans</p>
+          <h2 class="h2">Enterprise DBA Support, <span class="accent">Simplified</span></h2>
+        </div>
+        <span class="v-divider" aria-hidden="true"></span>
+        <p class="lead">Bronze, Silver, and Gold differ in how fast we respond and how often we look at your system before it becomes a problem — not in which services are in scope.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table plan-table">
+          <thead><tr>
+            <th class="feat">Feature</th>
+            <th class="tier tier--bronze"><span class="tier-head"><img src="images/medal-bronze.svg" alt="" width="54" height="54" style="--w:3.375rem;--h:3.375rem"><span><b>Bronze</b><small>Essential Support</small></span></span></th>
+            <th class="tier tier--silver"><span class="tier-head"><img src="images/medal-silver.svg" alt="" width="54" height="54" style="--w:3.375rem;--h:3.375rem"><span><b>Silver</b><small>Essential Support</small></span></span></th>
+            <th class="tier tier--gold"><span class="tier-head"><img src="images/medal-gold.svg" alt="" width="54" height="54" style="--w:3.375rem;--h:3.375rem"><span><b>Gold</b><small>Essential Support</small></span></span></th>
+          </tr></thead>
+          <tbody>
+          <tr><th scope="row"><img src="images/icon-clock-grey.svg" alt="" width="22" height="22" style="--w:1.375rem;--h:1.375rem"> Support hours</th><td data-label="Bronze">Business hours, 9×5</td><td data-label="Silver">Extended, 12×6</td><td data-label="Gold">24×7</td></tr>
+          <tr><th scope="row"><img src="images/icon-clock-grey.svg" alt="" width="22" height="22" style="--w:1.375rem;--h:1.375rem"> Health-check frequency</th><td data-label="Bronze">Quarterly</td><td data-label="Silver">Monthly</td><td data-label="Gold">24×7</td></tr>
+          <tr><th scope="row"><img src="images/icon-clock-grey.svg" alt="" width="22" height="22" style="--w:1.375rem;--h:1.375rem"> Patch management</th><td data-label="Bronze">Advisory only</td><td data-label="Silver">Scheduled quarterly patching</td><td data-label="Gold">Scheduled emergency patching</td></tr>
+          <tr><th scope="row"><img src="images/icon-clock-grey.svg" alt="" width="22" height="22" style="--w:1.375rem;--h:1.375rem"> Business reviews</th><td data-label="Bronze">Annual</td><td data-label="Silver">Quarterly</td><td data-label="Gold">Monthly</td></tr>
+          <tr><th scope="row"><img src="images/icon-clock-grey.svg" alt="" width="22" height="22" style="--w:1.375rem;--h:1.375rem"> Incident response SLA</th><td data-label="Bronze">Next business day</td><td data-label="Silver">4 business hours</td><td data-label="Gold">1 hour, 24×7</td></tr>
+          <tr><th scope="row"><img src="images/icon-clock-grey.svg" alt="" width="22" height="22" style="--w:1.375rem;--h:1.375rem"> Data Guard / RAC monitoring</th><td data-label="Bronze">Not included</td><td data-label="Silver">Business hours</td><td data-label="Gold">Continuous</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <!-- ============ INDUSTRIES ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Industry Experts</p>
+          <h2 class="h2">Smart Digital Solutions <span class="accent">Across Industries</span></h2>
+        </div>
+        <span class="v-divider" aria-hidden="true"></span>
+        <p class="lead">Transforming industry challenges into smarter digital experiences through innovative technology, scalable solutions, and user-focused strategies that improve efficiency, accelerate growth, and create measurable business value.</p>
+      </div>
+      <div class="ind-grid">
+        <div class="ind-media">
+          <img src="images/industry-oilgas.webp" alt="Oil and gas refinery at sunset" width="708" height="462">
+          <div class="ind-caption">
+            <div>
+              <h3 id="ind-title">Oil &amp; Gas</h3>
+              <p id="ind-desc">Secure digital solutions improving efficiency, safety, and operations in oil industries.</p>
+            </div>
+            <a href="#contact" class="round-btn" aria-label="Learn more"><img src="images/icon-arrow-up-right-white.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></a>
+          </div>
+        </div>
+        <div class="ind-tiles">
+          <button class="ind-tile is-active" data-title="Oil &amp; Gas"><span class="ind-ico"><img src="images/ind-oilgas.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem"></span>Oil &amp; Gas</button>
+          <button class="ind-tile" data-title="Logistics &amp; Distribution"><span class="ind-ico"><img src="images/ind-logistics.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem"></span>Logistics &amp; Distribution</button>
+          <button class="ind-tile" data-title="Real Estate"><span class="ind-ico"><img src="images/ind-realestate.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem"></span>Real Estate</button>
+          <button class="ind-tile" data-title="Finance &amp; Insurance"><span class="ind-ico"><img src="images/ind-finance.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem"></span>Finance &amp; Insurance</button>
+          <button class="ind-tile" data-title="Manufacturing"><span class="ind-ico"><img src="images/ind-manufacturing.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem"></span>Manufacturing</button>
+          <button class="ind-tile" data-title="Healthcare"><span class="ind-ico"><img src="images/ind-healthcare.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem"></span>Healthcare</button>
+          <button class="ind-tile" data-title="Education"><span class="ind-ico"><img src="images/ind-education.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem"></span>Education</button>
+          <button class="ind-tile" data-title="Travel &amp; Hospitality"><span class="ind-ico"><img src="images/ind-travel.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem"></span>Travel &amp; Hospitality</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="section section-tint">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Our Process</p>
+          <h2 class="h2">Your Journey from <span class="accent">Discovery to Delivery</span></h2>
+        </div>
+        <span class="v-divider" aria-hidden="true"></span>
+        <p class="lead">We follow a structured process from discovery and assessment through design, implementation, validation, and delivery, ensuring every solution aligns with your business goals, technical requirements, and expectations.</p>
+      </div>
+      <ol class="steps">
+        <li class="step"><span class="step-num">1</span><h3>Discovery</h3><p>Architecture, licensing, AWR history, and DR posture reviewed &amp; documented, not assumed.</p></li>
+        <li class="step"><span class="step-num">2</span><h3>Architecture</h3><p>Target-state design sized to your workload and RPO/RTO targets, reviewed before anything is built.</p></li>
+        <li class="step"><span class="step-num">3</span><h3>Implementation</h3><p>Build executed against the agreed design, in a maintenance window sized correctly the first time.</p></li>
+        <li class="step"><span class="step-num">4</span><h3>Validation</h3><p>Failover tests, load validation, and an AWR baseline captured so degradation is measurable later.</p></li>
+        <li class="step"><span class="step-num">5</span><h3>Handover</h3><p>Runbooks and a walkthrough with your team, or a direct transition into managed support.</p></li>
+      </ol>
+    </div>
+  </section>
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Testimonials</p>
+          <h2 class="h2">Words of Appreciation from <span class="accent">Our Clients</span></h2>
+        </div>
+        <span class="v-divider" aria-hidden="true"></span>
+        <div>
+          <p class="lead">We measure success through client satisfaction, long-term partnerships, and the measurable results businesses achieve through our development expertise.</p>
+          <div class="slider-nav">
+            <button class="nav-btn nav-prev" aria-label="Previous"><img src="images/icon-arrow-left.svg" alt="" width="32" height="32" style="--w:2rem;--h:2rem"></button>
+            <span class="slider-count"><span class="cur">1</span> / <span class="tot">5</span></span>
+            <button class="nav-btn nav-next" aria-label="Next"><img src="images/icon-arrow-right-white.svg" alt="" width="32" height="32" style="--w:2rem;--h:2rem"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="t-track-wrap container">
+      <div class="t-track">
+          <article class="t-card">
+            <p class="t-quote">Tavish Infotech brought strong technical expertise and a clear understanding of our business requirements. Their team handled the implementation smoothly, communicated clearly throughout the project, and delivered a reliable solution within the expected timeline.</p>
+            <div class="t-foot">
+              <img src="images/avatar-mike.webp" alt="" class="avatar avatar--lg">
+              <div><h3>Mike Hussy</h3><p>Co. Founder</p></div>
+              <img src="images/quote-mark.svg" alt="" class="t-mark" width="100" height="72" style="--w:6.25rem;--h:4.5rem">
+            </div>
+          </article>
+          <article class="t-card t-card--video">
+            <img src="images/testimonial-video.png" alt="Client video testimonial" class="t-video-img">
+            <button class="t-play" aria-label="Play testimonial video"><img src="images/icon-play-circle.svg" alt="" width="96" height="96" style="--w:6rem;--h:6rem"></button>
+            <div class="t-foot">
+              <div><h3>Mike Hussy</h3><p>Co. Founder</p></div>
+              <img src="images/quote-mark.svg" alt="" class="t-mark" width="100" height="72" style="--w:6.25rem;--h:4.5rem">
+            </div>
+          </article>
+          <article class="t-card">
+            <p class="t-quote">Tavish Infotech brought strong technical expertise and a clear understanding of our business requirements. Their team handled the implementation smoothly, communicated clearly throughout the project, and delivered a reliable solution within the expected timeline.</p>
+            <div class="t-foot">
+              <img src="images/avatar-mike.webp" alt="" class="avatar avatar--lg">
+              <div><h3>Mike Hussy</h3><p>Co. Founder</p></div>
+              <img src="images/quote-mark.svg" alt="" class="t-mark" width="100" height="72" style="--w:6.25rem;--h:4.5rem">
+            </div>
+          </article>
+          <article class="t-card t-card--video">
+            <img src="images/testimonial-video.png" alt="Client video testimonial" class="t-video-img">
+            <button class="t-play" aria-label="Play testimonial video"><img src="images/icon-play-circle.svg" alt="" width="96" height="96" style="--w:6rem;--h:6rem"></button>
+            <div class="t-foot">
+              <div><h3>Mike Hussy</h3><p>Co. Founder</p></div>
+              <img src="images/quote-mark.svg" alt="" class="t-mark" width="100" height="72" style="--w:6.25rem;--h:4.5rem">
+            </div>
+          </article>
+          <article class="t-card">
+            <p class="t-quote">Tavish Infotech brought strong technical expertise and a clear understanding of our business requirements. Their team handled the implementation smoothly, communicated clearly throughout the project, and delivered a reliable solution within the expected timeline.</p>
+            <div class="t-foot">
+              <img src="images/avatar-mike.webp" alt="" class="avatar avatar--lg">
+              <div><h3>Mike Hussy</h3><p>Co. Founder</p></div>
+              <img src="images/quote-mark.svg" alt="" class="t-mark" width="100" height="72" style="--w:6.25rem;--h:4.5rem">
+            </div>
+          </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BLOG ============ -->
+  <section class="section section-tint" id="blog">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Our Insights</p>
+          <h2 class="h2">Stay Ahead With <span class="accent">Technology Insights</span></h2>
+        </div>
+        <span class="v-divider" aria-hidden="true"></span>
+        <p class="lead">Stay informed with practical articles, expert perspectives, and emerging technology trends designed to help your business navigate digital transformation with confidence.</p>
+      </div>
+      <div class="post-grid">
+        <article class="post">
+          <a href="#" class="post-img"><img src="images/blog-1.webp" alt="FastConnect Diversity on Megaport Port" width="464" height="300"></a>
+          <div class="post-meta"><span class="tag">Artificial Intelligence</span><span class="date"><img src="images/icon-calendar.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> 21 Sep, 2026</span></div>
+          <h3><a href="#">FastConnect Diversity on Megaport Port</a></h3>
+          <p>Meta rebuilt the creator tool it killed in 2023 as a standalone AI iPhone app. Here is what it actually....</p>
+          <div class="post-foot">
+            <span class="author"><img src="images/avatar-mike.webp" alt="" class="avatar"><span><b>David Hussey</b><small>Author</small></span></span>
+            <a href="#" aria-label="Read article"><img src="images/icon-round-arrow-filled.svg" alt="" width="46" height="46" style="--w:2.875rem;--h:2.875rem"></a>
+          </div>
+        </article>
+        <article class="post">
+          <a href="#" class="post-img"><img src="images/blog-2.webp" alt="Adopting Oracle Fusion AI: Reuse, Extend, or Build New" width="464" height="300"></a>
+          <div class="post-meta"><span class="tag">Artificial Intelligence</span><span class="date"><img src="images/icon-calendar.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> 21 Sep, 2026</span></div>
+          <h3><a href="#">Adopting Oracle Fusion AI: Reuse, Extend, or Build New</a></h3>
+          <p>Meta rebuilt the creator tool it killed in 2023 as a standalone AI iPhone app. Here is what it actually....</p>
+          <div class="post-foot">
+            <span class="author"><img src="images/avatar-mike.webp" alt="" class="avatar"><span><b>David Hussey</b><small>Author</small></span></span>
+            <a href="#" aria-label="Read article"><img src="images/icon-round-arrow-filled.svg" alt="" width="46" height="46" style="--w:2.875rem;--h:2.875rem"></a>
+          </div>
+        </article>
+        <article class="post">
+          <a href="#" class="post-img"><img src="images/blog-3.webp" alt="Oracle AI Database@Azure DR and default DNS" width="464" height="300"></a>
+          <div class="post-meta"><span class="tag">Artificial Intelligence</span><span class="date"><img src="images/icon-calendar.svg" alt="" width="20" height="20" style="--w:1.25rem;--h:1.25rem"> 21 Sep, 2026</span></div>
+          <h3><a href="#">Oracle AI Database@Azure DR and default DNS</a></h3>
+          <p>Meta rebuilt the creator tool it killed in 2023 as a standalone AI iPhone app. Here is what it actually....</p>
+          <div class="post-foot">
+            <span class="author"><img src="images/avatar-mike.webp" alt="" class="avatar"><span><b>David Hussey</b><small>Author</small></span></span>
+            <a href="#" aria-label="Read article"><img src="images/icon-round-arrow-filled.svg" alt="" width="46" height="46" style="--w:2.875rem;--h:2.875rem"></a>
+          </div>
+        </article>
+      </div>
+      <div class="center"><a href="#" class="btn btn-primary btn-shadow">Explore More Insights <img src="images/icon-arrow-up-right-white.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></a></div>
+    </div>
+  </section>
+
+  <!-- ============ TECH STACK ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Tech Stack</p>
+          <h2 class="h2">The Technology Behind <span class="accent">Our Solutions</span></h2>
+        </div>
+        <span class="v-divider" aria-hidden="true"></span>
+        <p class="lead">We combine proven platforms, modern tools, and emerging technologies to build secure, scalable, high-performance solutions that streamline operations, enhance user experiences, and support long-term business growth.</p>
+      </div>
+      <div class="tech-tabs" role="tablist">
+        <button class="tech-tab is-active"><span>01</span>Mobile</button>
+        <button class="tech-tab"><span>02</span>Frontend</button>
+        <button class="tech-tab"><span>03</span>Backend</button>
+        <button class="tech-tab"><span>04</span>Infra and DevOps</button>
+        <button class="tech-tab"><span>05</span>Database</button>
+        <button class="tech-tab"><span>06</span>CMS</button>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-card"><img src="images/tech-react.svg" alt="" width="92" height="92" style="--w:5.75rem;--h:5.75rem"><span>ReactJS</span></div>
+        <div class="tech-card"><img src="images/tech-angular.svg" alt="" width="92" height="92" style="--w:5.75rem;--h:5.75rem"><span>Angular</span></div>
+        <div class="tech-card"><img src="images/tech-nextjs.svg" alt="" width="92" height="92" style="--w:5.75rem;--h:5.75rem"><span>Next.js</span></div>
+        <div class="tech-card"><img src="images/tech-vue.svg" alt="" width="92" height="92" style="--w:5.75rem;--h:5.75rem"><span>Vue.js</span></div>
+        <div class="tech-card"><img src="images/tech-javascript.svg" alt="" width="92" height="92" style="--w:5.75rem;--h:5.75rem"><span>Javascript</span></div>
+        <div class="tech-card"><img src="images/tech-typescript.svg" alt="" width="92" height="92" style="--w:5.75rem;--h:5.75rem"><span>Typescript</span></div>
+        <div class="tech-card"><img src="images/tech-html.svg" alt="" width="92" height="92" style="--w:5.75rem;--h:5.75rem"><span>HTML</span></div>
+        <div class="tech-card"><img src="images/tech-css.svg" alt="" width="92" height="92" style="--w:5.75rem;--h:5.75rem"><span>CSS</span></div>
+      </div>
+    </div>
+  </section>
+  <!-- ============ FAQ ============ -->
+  <section class="section section-tint">
+    <div class="container faq-wrap">
+      <div class="faq-intro">
+        <p class="eyebrow">FAQs</p>
+        <h2 class="h2">Everything You Need to Know <span class="accent">About Our Solutions</span></h2>
+        <p class="lead">Explore clear answers about our services, solutions, processes, technologies, support, and engagement models. Understand how Tavish Infotech approaches every project, delivers reliable technology solutions, and supports your business goals, helping you make confident decisions and take the next step toward digital transformation, innovation, efficiency, and sustainable growth.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>What services does Tavish Infotech provide?<span class="faq-ico" aria-hidden="true"></span></summary>
+          <p>Tavish Infotech provides enterprise technology services including Oracle solutions, software development, cloud services, digital transformation, UI/UX design, and IT consulting.</p>
+        </details>
+        <details class="faq">
+          <summary>Do you provide Oracle DBA support?<span class="faq-ico" aria-hidden="true"></span></summary>
+          <p>Add answer here.</p>
+        </details>
+        <details class="faq">
+          <summary>Can you help with Oracle database migration?<span class="faq-ico" aria-hidden="true"></span></summary>
+          <p>Add answer here.</p>
+        </details>
+        <details class="faq">
+          <summary>Do you provide 24×7 database support?<span class="faq-ico" aria-hidden="true"></span></summary>
+          <p>Add answer here.</p>
+        </details>
+        <details class="faq">
+          <summary>Can you provide a dedicated DBA resource?<span class="faq-ico" aria-hidden="true"></span></summary>
+          <p>Add answer here.</p>
+        </details>
+        <details class="faq">
+          <summary>What industries do you serve?<span class="faq-ico" aria-hidden="true"></span></summary>
+          <p>Add answer here.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Contact Us</p>
+          <h2 class="h2">Transform Your Business with <span class="accent">Digital Innovation</span></h2>
+        </div>
+        <span class="v-divider" aria-hidden="true"></span>
+        <p class="lead">Leverage innovative technologies, scalable digital solutions, and user-centered strategies to streamline operations, enhance customer experiences, improve efficiency, and unlock sustainable growth across your organization.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <ul>
+          <li><span class="icon-box icon-box--md"><img src="images/icon-phone.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem"></span><div><h3>Call Us</h3><p><a href="tel:+446476379108">+44 647 637 9108</a></p></div></li>
+          <li><span class="icon-box icon-box--md"><img src="images/icon-mail.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem"></span><div><h3>Email</h3><p><a href="mailto:info@tavishinfotech.com">info@tavishinfotech.com</a></p></div></li>
+          <li><span class="icon-box icon-box--md"><img src="images/icon-location.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem"></span><div><h3>Location</h3><p>18 King Street, Westminster, London, SW1A 2HQ, United Kingdom</p></div></li>
+          <li><span class="icon-box icon-box--md"><img src="images/icon-users-red36.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem"></span><div><h3>Teams</h3><p>Tavish Infotech</p></div></li>
+          <li><span class="icon-box icon-box--md"><img src="images/icon-users-red36.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem"></span><div><h3>Response time</h3><p>Bronze: Next Business Day | Gold: 1-Hour Response, 24×7</p></div></li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-shadow">Company Profile <img src="images/icon-document.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></a>
+        </div>
+        <form class="contact-form" action="#" method="post">
+          <h3>Let’s Discuss Your Idea</h3>
+          <div class="form-grid">
+            <label><span class="lbl">Full Name<span class="req">*</span></span><input type="text" name="name" placeholder="Enter your name" required></label>
+            <label><span class="lbl">Email<span class="req">*</span></span><input type="email" name="email" placeholder="Enter your email" required></label>
+            <label><span class="lbl">Phone Number<span class="req">*</span></span><input type="tel" name="phone" placeholder="Enter your phone number" required></label>
+            <label><span class="lbl">Company<span class="req">*</span></span><input type="text" name="company" placeholder="Enter your company" required></label>
+            <label class="full"><span class="lbl">Brief Description</span><textarea name="message" rows="4" placeholder="Tell us more about your project or requirement in details"></textarea></label>
+          </div>
+          <div class="assure">
+            <span><img src="images/icon-check-circle.svg" alt="" width="28" height="28" style="--w:1.75rem;--h:1.75rem"> All our projects are secured by NDA</span>
+            <span><img src="images/icon-check-circle.svg" alt="" width="28" height="28" style="--w:1.75rem;--h:1.75rem"> 100% Secure. Zero Spam</span>
+          </div>
+          <div class="form-foot">
+            <button type="submit" class="btn btn-primary btn-shadow">Send Your Inquiry <img src="images/icon-arrow-up-right-white.svg" alt="" width="24" height="24" style="--w:1.5rem;--h:1.5rem"></button>
+            <p>All your data will remain strictly confidential. For more information check our <a href="#">Privacy Policy.</a></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <img src="images/footer-corner-tl.svg" alt="" class="f-corner f-corner--tl" aria-hidden="true">
+    <img src="images/footer-corner-br.svg" alt="" class="f-corner f-corner--br" aria-hidden="true">
+    <div class="container">
+      <div class="f-cols">
+        <div class="f-col"><h3>Company</h3><ul><li><a href="#">About Us</a></li><li><a href="#">Services</a></li><li><a href="#">Our Process</a></li><li><a href="#">Engagement Model</a></li><li><a href="#">Portfolio</a></li><li><a href="#">Blog</a></li><li><a href="#">Sitemap</a></li></ul></div>
+        <div class="f-col"><h3>Services</h3><ul><li><a href="#">iPhone App Development</a></li><li><a href="#">Android App Development</a></li><li><a href="#">Asp.net Development</a></li><li><a href="#">Web Development</a></li><li><a href="#">UI/UX Development</a></li><li><a href="#">IT Staff Augmentation</a></li><li><a href="#">SEO Services</a></li></ul></div>
+        <div class="f-col"><h3>Hire Dedicated Developers</h3><ul><li><a href="#">Hire Android Developers</a></li><li><a href="#">Hire .NET Developers</a></li><li><a href="#">Hire Flutter Developers</a></li><li><a href="#">Hire iPhone Developers</a></li><li><a href="#">Hire Mobile Developers</a></li><li><a href="#">Hire Software Developers</a></li></ul></div>
+        <div class="f-col"><h3>Industry</h3><ul><li><a href="#">Healthcare</a></li><li><a href="#">Logistics</a></li><li><a href="#">Wellness &amp; Fitness</a></li><li><a href="#">Real Estate</a></li><li><a href="#">Food &amp; Restaurant</a></li><li><a href="#">E-commerce</a></li><li><a href="#">Education</a></li></ul></div>
+        <div class="f-col"><h3>Solution</h3><ul><li><a href="#">On Demand</a></li><li><a href="#">Taxi Booking</a></li><li><a href="#">Restaurant</a></li><li><a href="#">Fitness</a></li><li><a href="#">Social Networking</a></li><li><a href="#">Dating App</a></li></ul></div>
+      </div>
+      <div class="f-brand">
+        <img src="images/footer-tavish.svg" alt="" class="f-word" aria-hidden="true">
+        <div class="f-social">
+          <span class="f-social-title">Follow Our Work</span>
+          <div class="f-social-links">
+          <a href="#" class="social"><img src="images/social-linkedin.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem">LinkedIn</a>
+          <a href="#" class="social"><img src="images/social-instagram.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem">Instagram</a>
+          <a href="#" class="social"><img src="images/social-facebook.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem">Facebook</a>
+          <a href="#" class="social"><img src="images/social-dribbble.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem">Dribbble</a>
+          <a href="#" class="social"><img src="images/social-twitter.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem">Twitter</a>
+          <a href="#" class="social"><img src="images/social-behance.svg" alt="" width="36" height="36" style="--w:2.25rem;--h:2.25rem">Behance</a>
+          </div>
+        </div>
+      </div>
+      <div class="f-bottom">
+        <p>© Copyright 2026 Tavish Infotech Pvt. Ltd. All rights reserved</p>
+        <p><a href="#">Privacy Policy</a><span>|</span><a href="#">Terms of Use</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
